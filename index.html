@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        .info{
+            background: rgb(33, 31, 31);
+            color: aliceblue;
+            display: flex;
+            gap: 20px;
+            padding: 6px;
+            padding-left: 60px;
+        }
+        .hub{
+          position: absolute;
+          right: 5%;
+        }
+        .right{
+          position: absolute;
+          left: 0%;
+        }
+        .menu{
+         display: flex;
+         background-color: rgb(228, 228, 216);
+         justify-content:flex-end;
+         gap: 18px;
+         flex-wrap: nowrap  ;
+        }
+        ul li{
+          list-style: none;
+          padding: 25px;
+        }
+        li a{
+          text-decoration: none;
+          font-size: 20px;
+        }
+        a:hover{
+          font-weight: bold;
+         text-decoration: underline;
+        }
+        .title{
+          padding-left: 95px;
+          font-size: 55px;
+          color:brown;
+        }
+        .searchbar{
+          position: absolute;
+          right:49%;
+          top: 7%;
+        }
+        .search{
+          border: hidden;
+          border-radius: 10px;
+          box-shadow: 5px 5px 10px;
+        }
+        .mob{
+          width: 100%;
+          height: 700px;
+          background-color: rgb(205, 193, 178);
+        }
+        .shoe{
+          position: absolute;
+          right:12%;
+          top:30%
+        }
+        .she{
+          padding-left: 180px;
+          padding-top: 180px;
+          font-size: 70px;
+          color: azure;
+        }
+        .some{
+          margin-top: 8px;
+          padding-left: 180px;
+          color: azure;
+        }
+         .prize{
+          margin-top: 8px;
+          padding-left: 180px;
+          color: azure;
+        }
+        .cash{
+          margin-top: 8px;
+          padding-left: 180px;
+          color: azure;
+        }
+        .company{
+          font-size: 50px;
+          margin-top: 45px;
+          padding-left: 210px;
+          color: azure;
+        }
+        .categories{
+          text-align: center;
+          margin-top: 40px;
+        }
+        .cat{
+          font-size: 45px;
+        }
+        .subtitle{
+          font-size:20px;
+          margin-top: 16px;
+        }
+        .gap{
+          display: flex;
+          justify-content:space-around;
+          margin-top: 30px;
+        }
+        .term{
+          border: 1px hidden; 
+          border-radius: 50%;
+          height: 200px;
+          width: 200px;
+          padding:5px;
+        }
+        .he{
+          margin-top: 30px;
+        }
+        .btn{
+          padding: 10px;
+          background-color: darkcyan;
+          margin-top: 10px;
+          width: 120px;
+          border: none;
+          
+        }
+        .show{
+          text-decoration: none;
+          color: whitesmoke;
+        }
+        .victus{
+          margin-top: 60px;
+          text-align: center;
+          background-color:rgb(205, 193, 178) ;
+        }
+        .adarsh{
+          padding-top: 30px;
+          font-size: 45px;
+        }
+        .product{
+          margin-top: 20px;
+           padding-bottom: 20px;
+        }
+        .goat{
+          display: flex;
+          justify-content: space-around;
+        }
+
+    </style>
+</head>
+<body>
+  <header>
+    <div class="info">
+      <p class="mail">Mail: info@company.com</p>|
+      <span>contact: 8575655545</span>
+      <div class="hub">
+        <p>Business Hub</p>
+      </div>
+      
+    </div>
+    <div class="navbar">
+      <div class="right">
+        <h1 class="title">Zay</h1>
+      </div>
+      <div class="center">
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="searchbar">
+        <input type="search" placeholder="Search here" style="width: 300px; height: 30px; padding: 5px;" class="search">
+      </div>
+    </div>
+    <div class="mob">
+      <h1 class="she">Make Your <br> Style</h1>
+      <p class="some">Tampil beda dengan sepatu aerostreet <br> 
+        buat style kamu lebih berkeleas. </p>
+        <h2 class="prize">Starts from</h2>
+        <h1 class="cash">Rs. 499.00</h1>
+        <h1 class="company"> Puma | Adidas | Nike | Reebok</h1>
+      <img src="shoes.png" alt="img" width="610px" height="480px" class="shoe">
+    </div>
+  </header>  
+  <main>
+    <div class="categories">
+      <h1 class="cat">Categories of The Month</h1>
+      <p class="subtitle">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt <br>
+        mollit anim id est laborum.</p>
+      <div class="gap">
+      <div class="category">
+        <img src="shoe.png" alt="image" class="term">
+        <h3 class="he">shoes</h3>
+        <button class="btn">
+          <a href="https://www.amazon.in/s?k=shoes&crid=3PI0IORJL8OLQ&sprefix=shoes%2Caps%2C235&ref=nb_sb_noss_2" class="show">GO Shop</a>
+        </button>
+      </div>
+      <div class="category">
+        <img src="watch.png" alt="image" class="term">
+        <h3 class="he">Watches</h3>
+        <button class="btn">
+          <a href="https://www.amazon.in/s?k=watches&crid=492MM0J3YF13&sprefix=watches%2Caps%2C272&ref=nb_sb_noss_2" class="show">GO Shop</a>
+        </button>
+      </div>
+       <div class="category">
+        <img src="gogle.png" alt="image" class="term">
+        <h3 class="he">Accessories</h3>
+        <button class="btn">
+          <a href="https://www.amazon.in/s?k=google&crid=27ZWPSY3K59TS&sprefix=google+%2Caps%2C312&ref=nb_sb_noss_2" class="show">GO Shop</a>
+        </button>
+       </div>
+       </div>
+       
+      
+    </div>
+    <div class="victus">
+       <h1 class="adarsh">Featured Products</h1>
+       <p class="product">Reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.<br>
+         Excepteur sint occaecat cupidatat non proident.</p>
+    
+        <div class="goat">
+
+          <div class="feature">
+            <img src="camera (1).png" alt="image">
+          </div>
+
+         <div class="feature">
+           <img src="mobile.png" alt="image">
+         </div>
+
+         <div class="feature">
+           <img src="headphone.png" alt="image">
+         </div>
+
+       </div>
+
+      </div>
+   </div>
+  </main>
+    
+</body>
+</html>
+
+

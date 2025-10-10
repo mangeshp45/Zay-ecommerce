@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        .info{
+            background: rgb(33, 31, 31);
+            color: aliceblue;
+            display: flex;
+            gap: 20px;
+            padding: 6px;
+            padding-left: 60px;
+        }
+        .hub{
+          position: absolute;
+          right: 5%;
+        }
+        .right{
+          position: absolute;
+          left: 0%;
+        }
+        .menu{
+         display: flex;
+         background-color: rgb(228, 228, 216);
+         justify-content:flex-end;
+         gap: 18px;
+        }
+        ul li{
+          list-style: none;
+          padding: 25px;
+        }
+        li a{
+          text-decoration: none;
+          font-size: 20px;
+        }
+        a:hover{
+          font-weight: bold;
+         text-decoration: underline;
+        }
+        .title{
+          padding-left: 95px;
+          font-size: 55px;
+          color:brown;
+        }
+        .searchbar{
+          position: absolute;
+          right:49%;
+          top: 7%;
+        }
+        .search{
+          border: hidden;
+          border-radius: 10px;
+          box-shadow: 5px 5px 10px;
+        }
+</style>
+</head>
+<body>
+     <div class="info">
+      <p class="mail">Mail: info@company.com</p>|
+      <span>contact: 8575655545</span>
+      <div class="hub">
+        <p>Business Hub</p>
+      </div>
+      
+    </div>
+    <div class="navbar">
+      <div class="right">
+        <h1 class="title">Zay</h1>
+      </div>
+      <div class="center">
+        <ul class="menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="searchbar">
+        <input type="search" placeholder="Search here" style="width: 300px; height: 30px; padding: 5px;" class="search">
+      </div>
+    </div>
+</body>
+</html>
