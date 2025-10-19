@@ -151,6 +151,81 @@
           display: flex;
           justify-content: space-around;
         }
+.featured-products {
+  text-align: center;
+}
+
+.featured-products h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.featured-products p {
+  font-size: 1em;
+  color: #666;
+  margin-bottom: 40px;
+}
+.product-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.product-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 320px;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.product-info {
+  padding: 16px;
+  text-align: left;
+}
+
+.rating {
+  color: gold;
+  font-size: 1.1em;
+}
+
+.rating .dim {
+  color: #ccc;
+}
+
+.price {
+  float: right;
+  font-weight: bold;
+  color: #777;
+}
+
+.product-info h3 {
+  margin: 12px 0 8px;
+  font-size: 1.2em;
+}
+
+.product-info p {
+  font-size: 0.9em;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.reviews {
+  font-size: 0.85em;
+  color: #aaa;
+}
+
 
     </style>
 </head>
@@ -171,7 +246,7 @@
       <div class="center">
         <ul class="menu">
           <li><a href="index.html">Home</a></li>
-          <li><a href="#">About</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="#">Shop</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -221,28 +296,59 @@
        
       
     </div>
-    <div class="victus">
-       <h1 class="adarsh">Featured Products</h1>
-       <p class="product">Reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.<br>
-         Excepteur sint occaecat cupidatat non proident.</p>
-    
-        <div class="goat">
 
-          <div class="feature">
-            <img src="camera (1).png" alt="image">
+    <section class="featured-products">
+    <h1>Featured Product</h1>
+    <p>Reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.<br/>
+       Excepteur sint occaecat cupidatat non proident.</p>
+
+    <div class="product-grid">
+      
+      
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x200?text=Gym+Weight" alt="Gym Weight">
+        <div class="product-info">
+          <div class="rating">
+            <span>★</span><span>★</span><span>★</span><span class="dim">★</span><span class="dim">★</span>
           </div>
-
-         <div class="feature">
-           <img src="mobile.png" alt="image">
-         </div>
-
-         <div class="feature">
-           <img src="headphone.png" alt="image">
-         </div>
-
-       </div>
-
+          <div class="price">$240.00</div>
+          <h3>Gym Weight</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt in culpa qui officia deserunt.</p>
+          <div class="reviews">Reviews (24)</div>
+        </div>
       </div>
+
+      
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x200?text=Smart+Watch" alt="Cloud Nike Shoes">
+        <div class="product-info">
+          <div class="rating">
+            <span>★</span><span>★</span><span>★</span><span class="dim">★</span><span class="dim">★</span>
+          </div>
+          <div class="price">$480.00</div>
+          <h3>Cloud Nike Shoes</h3>
+          <p>Aenean gravida dignissim finibus. Nullam ipsum diam, posuere vitae pharetra sed, commodo ullamcorper.</p>
+          <div class="reviews">Reviews (48)</div>
+        </div>
+      </div>
+
+      
+      <div class="product-card">
+        <img src="" alt="Summer Addides Shoes">
+        <div class="product-info">
+          <div class="rating">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <div class="price">$360.00</div>
+          <h3>Summer Addides Shoes</h3>
+          <p>Curabitur ac mi sit amet diam luctus porta. Phasellus pulvinar sagittis diam, et scelerisque ipsum lobortis nec.</p>
+          <div class="reviews">Reviews (74)</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
    </div>
   </main>
     
