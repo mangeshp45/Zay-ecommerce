@@ -1,453 +1,450 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ecommerce</title>
-    <style>
-        *{
-            margin: 0%;
-            padding: 0%;
-        }
-        .info{
-            background: rgb(33, 31, 31);
-            color: aliceblue;
-            display: flex;
-            gap: 20px;
-            padding: 6px;
-            padding-left: 60px;
-        }
-        .hub{
-          position: absolute;
-          right: 5%;
-        }
-        .right{
-          position: absolute;
-          left: 0%;
-        }
-        .menu{
-         display: flex;
-         background-color: rgb(228, 228, 216);
-         justify-content:flex-end;
-         gap: 18px;
-         flex-wrap: nowrap  ;
-        }
-        ul li{
-          list-style: none;
-          padding: 25px;
-        }
-        li a{
-          text-decoration: none;
-          font-size: 20px;
-        }
-        a:hover{
-          font-weight: bold;
-         text-decoration: underline;
-        }
-        .title{
-          padding-left: 95px;
-          font-size: 55px;
-          color:brown;
-        }
-        .searchbar{
-          position: absolute;
-          right:49%;
-          top: 7%;
-        }
-        .search{
-          border: hidden;
-          border-radius: 10px;
-          box-shadow: 5px 5px 10px;
-        }
-        .mob{
-          width: 100%;
-          height: 700px;
-          background-color: rgb(205, 193, 178);
-        }
-        .shoe{
-          position: absolute;
-          right:12%;
-          top:30%
-        }
-        .she{
-          padding-left: 180px;
-          padding-top: 180px;
-          font-size: 70px;
-          color: azure;
-        }
-        .some{
-          margin-top: 8px;
-          padding-left: 180px;
-          color: azure;
-        }
-         .prize{
-          margin-top: 8px;
-          padding-left: 180px;
-          color: azure;
-        }
-        .cash{
-          margin-top: 8px;
-          padding-left: 180px;
-          color: azure;
-        }
-        .company{
-          font-size: 50px;
-          margin-top: 45px;
-          padding-left: 210px;
-          color: azure;
-        }
-        .categories{
-          text-align: center;
-          margin-top: 40px;
-        }
-        .cat{
-          font-size: 45px;
-        }
-        .subtitle{
-          font-size:20px;
-          margin-top: 16px;
-        }
-        .gap{
-          display: flex;
-          justify-content:space-around;
-          margin-top: 30px;
-        }
-        .term{
-          border: 1px hidden; 
-          border-radius: 50%;
-          height: 200px;
-          width: 200px;
-          padding:5px;
-        }
-        .he{
-          margin-top: 30px;
-        }
-        .btn{
-          padding: 10px;
-          background-color: darkcyan;
-          margin-top: 10px;
-          width: 120px;
-          border: none;
-          
-        }
-        .show{
-          text-decoration: none;
-          color: whitesmoke;
-        }
-        .victus{
-          margin-top: 60px;
-          text-align: center;
-          background-color:rgb(205, 193, 178) ;
-        }
-        .adarsh{
-          padding-top: 30px;
-          font-size: 45px;
-        }
-        .product{
-          margin-top: 20px;
-           padding-bottom: 20px;
-        }
-        .goat{
-          display: flex;
-          justify-content: space-around;
-        }
-        .featured-products {
-          text-align: center;
-          margin-top: 8%;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Ecommerce</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-        .featured-products h1 {
-          font-size: 2.5em;
-          margin-bottom: 10px;
-        }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
 
-        .featured-products p {
-          font-size: 1em;
-          color: #666;
-          margin-bottom: 40px;
-        }
-        .product-grid {
-          display: flex;
-          gap: 20px;
-          justify-content: center;
-          flex-wrap: wrap;
-        }
-        .product-card {
-          background-color: white;
-          border-radius: 8px;
-          box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-          overflow: hidden;
-          width: 320px;
-          transition: transform 0.2s;
-        }
+   
+    .info {
+      background: rgb(33, 31, 31);
+      color: aliceblue;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 20px;
+      flex-wrap: wrap;
+    }
 
-        .product-card:hover {
-          transform: translateY(-5px);
-        }
+    .info p, .info span {
+      margin: 0 10px;
+      font-size: 14px;
+    }
 
-        .product-card img {
-          width: 100%;
-          height: auto;
-          display: block;
-        } 
+   
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding: 10px 20px;
+    }
 
-        .product-info {
-          padding: 16px;
-          text-align: left;
-        }
+    .title {
+      font-size: 40px;
+      color: brown;
+    }
 
-        .rating {
-          color: gold;
-          font-size: 1.1em;
-        }
+    .menu {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
 
-        .rating .dim {
-          color: #ccc;
-        }
+    .menu li a {
+      text-decoration: none;
+      font-size: 18px;
+      color: black;
+    }
 
-        .price {
-          float: right;
-          font-weight: bold;
-          color: #777;
-        }
+    .menu li a:hover {
+      font-weight: bold;
+      text-decoration: underline;
+    }
 
-        .product-info h3 {
-          margin: 12px 0 8px;
-          font-size: 1.2em;
-        }
+    .searchbar input {
+      padding: 8px;
+      width: 250px;
+      border-radius: 8px;
+      border: none;
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    }
 
-       .product-info p {
-          font-size: 0.9em;
-          color: #555;
-          margin-bottom: 10px;
-        }
-        .reviews {
-          font-size: 0.85em;
-          color: #aaa;
-        }
-        .footer {
-          background-color: #0d1725;
-          color: #fff;
-          padding: 40px 20px;
-        }
-        .footer-container {
-          display: flex;
-          justify-content: space-between;
-          flex-wrap: wrap;
-          border-bottom: 1px solid #2c3e50;
-          padding-bottom: 30px;
-        }
-        .footer-column {
-          flex: 1;
-          min-width: 220px;
-          margin-bottom: 20px;
-        }
-        .footer-column h3 {
-          color: #4CAF50;
-          margin-bottom: 15px;
-        }
-        .footer-column h4 {
-          font-size: 20px;
-          margin-bottom: 15px;
-          color: #ffffff;
-        }
-        .footer-column ul {
-          list-style: none;
-        }
-        .footer-column ul li {
-          margin-bottom: 10px;
-        }
-        .footer-column ul li a {
-          color: #ccc;
-          text-decoration: none;
-          transition: 0.3s;
-        }
-        .footer-column ul li a:hover {
-          color: #4CAF50;
-        }
-        .contact-info li {
-          display: flex;
-          align-items: center;
-          gap: 10px;
-          color: #ccc;
-        }
-        .contact-info i {
-          width: 20px;
-        }
-        .footer-bottom {
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          flex-wrap: wrap;
-          padding: 30px 0;
-          border-top: 1px solid #2c3e50;
-        }
-        .subscribe-form {
-          display: flex;
-          margin-top: 10px;
-        }
-        .subscribe-form input {
-          padding: 10px;
-          border: none;
-          border-radius: 3px 0 0 3px;
-          outline: none;
-          width: 250px;
-        }
-        .subscribe-form button {
-          padding: 10px 20px;
-          background-color: #4CAF50;
-          color: white;
-          border: none;
-          border-radius: 0 3px 3px 0;
-          cursor: pointer;
-          transition: background-color 0.3s;
-        }
-        .subscribe-form button:hover {
-          background-color: #43a047;
-        }
-        .footer-credit {
-          text-align: center;
-          margin-top: 20px;
-          color: #aaa;
-          font-size: 14px;
-        }
-        .footer-credit a {
-          color: #4CAF50;
-          text-decoration: none;
-        }
+    
+    .mob {
+      background: linear-gradient(to right,rgb(232, 219, 194),rgb(199, 199, 223));
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 50px 20px;
+      position: relative;
+    }
+
+    .mob h1.she {
+      font-size: 50px;
+      color: #101010;
+      padding-left: 10%; 
+    }
+
+    .mob p.some, .mob h2.prize, .mob h1.cash, .mob h1.company {
+      color: #101010;
+      margin-top: 10px;
+       padding-left: 10%; 
+    }
+
+    .shoe {
+      max-width: 100%;
+      height: auto;
+      position: absolute;
+      right: 15%;
+      bottom: 95px;
+    }
+
+    
+    .categories {
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px;
+    }
+
+    .cat {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      color: #555;
+    }
+
+    .gap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10%;
+      margin-top: 30px;
+    }
+
+    .category {
+      text-align: center;
+    }
+
+    .term {
+      border-radius: 50%;
+      height: 160px;
+      width: 160px;
+      object-fit: cover;
+    }
+
+    .btn {
+      padding: 10px;
+      background-color: darkcyan;
+      border: none;
+      margin-top: 10px;
+      border-radius: 4px;
+    }
+
+    .btn .show {
+      color: #fff;
+      text-decoration: none;
+    }
+
+   
+    .featured-products {
+      text-align: center;
+      padding: 50px 20px;
+      background-color: #f9f9f9;
+      margin-top: 5%;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 50px;
+      margin-top: 5%;
+    }
+
+    .product-card {
+      background: #fff;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+    }
+
+    .product-info {
+      padding: 15px;
+      text-align: left;
+    }
+
+    .rating {
+      color: gold;
+    }
+
+    .dim {
+      color: #ccc;
+    }
+
+    .price {
+      float: right;
+      font-weight: bold;
+      color: #777;
+    }
+
+    .reviews {
+      font-size: 0.85em;
+      color: #aaa;
+    }
+
+    
+    .footer {
+      background-color: #0d1725;
+      color: #fff;
+      padding: 40px 20px;
+      margin-top: 5%;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .footer-column h3,
+    .footer-column h4 {
+      margin-bottom: 15px;
+      color: #4CAF50;
+    }
+
+    .footer-column ul {
+      list-style: none;
+    }
+
+    .footer-column ul li a {
+      color: #ccc;
+      text-decoration: none;
+    }
+
+    .footer-column ul li a:hover {
+      color: #4CAF50;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #2c3e50;
+      margin-top: 30px;
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .subscribe-form {
+      display: flex;
+    }
+
+    .subscribe-form input {
+      padding: 10px;
+      border-radius: 4px 0 0 4px;
+      border: none;
+      width: 200px;
+    }
+
+    .subscribe-form button {
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .footer-credit {
+      text-align: center;
+      color: #aaa;
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    .footer-credit a {
+      color: #4CAF50;
+      text-decoration: none;
+    }
+
+    
+    @media (max-width: 768px) {
+      .shoe {
+        position: static;
+        width: 100%;
+        margin-top: 20px;
+      }
+
+      .mob {
+        align-items: center;
+        text-align: center;
+      }
+
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .menu {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .searchbar input {
+        width: 100%;
+      }
+
+      .footer-container, .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .subscribe-form {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .subscribe-form input, .subscribe-form button {
+        width: 100%;
+        border-radius: 4px;
+      }
+
+      .product-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
   </style>
 </head>
 <body>
+
+ 
   <header>
     <div class="info">
-      <p class="mail">Mail: info@company.com</p>|
-      <span>contact: 8575655545</span>
-      <div class="hub">
-        <p>Business Hub</p>
-      </div>
-      
+      <p>Mail: info@company.com</p>
+      <span>Contact: 8575655545</span>
+      <p>Business Hub</p>
     </div>
+
     <div class="navbar">
-      <div class="right">
-        <h1 class="title">Zay</h1>
-      </div>
-      <div class="center">
-        <ul class="menu">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="#">Shop</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
+      <h1 class="title">Zay</h1>
+      <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
       <div class="searchbar">
-        <input type="search" placeholder="Search here" style="width: 300px; height: 30px; padding: 5px;" class="search">
+        <input type="search" placeholder="Search here" />
       </div>
     </div>
+
     <div class="mob">
       <h1 class="she">Make Your <br> Style</h1>
-      <p class="some">Tampil beda dengan sepatu aerostreet <br> 
-        buat style kamu lebih berkeleas. </p>
-        <h2 class="prize">Starts from</h2>
-        <h1 class="cash">Rs. 499.00</h1>
-        <h1 class="company"> Puma | Adidas | Nike | Reebok</h1>
-      <img src="shoes.png" alt="img" width="610px" height="480px" class="shoe">
+      <p class="some">Tampil beda dengan sepatu aerostreet <br> buat style kamu lebih berkeleas.</p>
+      <h2 class="prize">Starts from</h2>
+      <h1 class="cash">Rs. 499.00</h1>
+      <h1 class="company">Puma | Adidas | Nike | Reebok</h1>
+      <img src="shoes.png" alt="Shoe Image" class="shoe">
     </div>
-  </header>  
-  <main>
-    <div class="categories">
-      <h1 class="cat">Categories of The Month</h1>
-      <p class="subtitle">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt <br>
-        mollit anim id est laborum.</p>
-      <div class="gap">
+  </header>
+
+ 
+  <section class="categories">
+    <h1 class="cat">Categories of The Month</h1>
+    <p class="subtitle">Explore top fashion and accessories to upgrade your look.</p>
+
+    <div class="gap">
       <div class="category">
-        <img src="shoe.png" alt="image" class="term">
-        <h3 class="he">shoes</h3>
-        <button class="btn">
-          <a href="https://www.amazon.in/s?k=shoes&crid=3PI0IORJL8OLQ&sprefix=shoes%2Caps%2C235&ref=nb_sb_noss_2" class="show">GO Shop</a>
-        </button>
+        <img src="shoe.png" alt="Shoes" class="term">
+        <h3>Shoes</h3>
+        <button class="btn"><a href="#" class="show">GO Shop</a></button>
       </div>
       <div class="category">
-        <img src="watch.png" alt="image" class="term">
-        <h3 class="he">Watches</h3>
-        <button class="btn">
-          <a href="https://www.amazon.in/s?k=watches&crid=492MM0J3YF13&sprefix=watches%2Caps%2C272&ref=nb_sb_noss_2" class="show">GO Shop</a>
-        </button>
+        <img src="watch.png" alt="Watches" class="term">
+        <h3>Watches</h3>
+        <button class="btn"><a href="#" class="show">GO Shop</a></button>
       </div>
-       <div class="category">
-        <img src="gogle.png" alt="image" class="term">
-        <h3 class="he">Accessories</h3>
-        <button class="btn">
-          <a href="https://www.amazon.in/s?k=google&crid=27ZWPSY3K59TS&sprefix=google+%2Caps%2C312&ref=nb_sb_noss_2" class="show">GO Shop</a>
-        </button>
-       </div>
-       </div>
-       
-      
-    </div>
-
-    <section class="featured-products">
-    <h1>Featured Product</h1>
-    <p>Reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.<br/>
-       Excepteur sint occaecat cupidatat non proident.</p>
-
-    <div class="product-grid">
-      
-      
-      <div class="product-card">
-        <img src="mobile.png" alt="Mobile">
-        <div class="product-info">
-          <div class="rating">
-            <span>★</span><span>★</span><span>★</span><span class="dim">★</span><span class="dim">★</span>
-          </div>
-          <div class="price">$240.00</div>
-          <h3>Gym Weight</h3>
-          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt in culpa qui officia deserunt.</p>
-          <div class="reviews">Reviews (24)</div>
-        </div>
+      <div class="category">
+        <img src="gogle.png" alt="Accessories" class="term">
+        <h3>Accessories</h3>
+        <button class="btn"><a href="#" class="show">GO Shop</a></button>
       </div>
-
-      
-      <div class="product-card">
-        <img src="camera (1).png" alt="camera">
-        <div class="product-info">
-          <div class="rating">
-            <span>★</span><span>★</span><span>★</span><span class="dim">★</span><span class="dim">★</span>
-          </div>
-          <div class="price">$480.00</div>
-          <h3>Cloud Nike Shoes</h3>
-          <p>Aenean gravida dignissim finibus. Nullam ipsum diam, posuere vitae pharetra sed, commodo ullamcorper.</p>
-          <div class="reviews">Reviews (48)</div>
-        </div>
-      </div>
-
-      
-      <div class="product-card">
-        <img src="tv.png" alt="Camera">
-        <div class="product-info">
-          <div class="rating">
-            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-          </div>
-          <div class="price">$360.00</div>
-          <h3>Summer Addides Shoes</h3>
-          <p>Curabitur ac mi sit amet diam luctus porta. Phasellus pulvinar sagittis diam, et scelerisque ipsum lobortis nec.</p>
-          <div class="reviews">Reviews (74)</div>
-        </div>
-      </div>
-
     </div>
   </section>
 
-   </div>
-  </main>
+ 
+  <section class="featured-products">
+    <h1>Featured Products</h1>
+    <p>Our top picks just for you. Quality and style guaranteed.</p>
 
-   <footer class="footer">
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="mobile.png" alt="Mobile">
+        <div class="product-info">
+          <div class="rating">★★★<span class="dim">★★</span></div>
+          <div class="price">$240.00</div>
+          <h3>Gym Weight</h3>
+          <p>Top-tier quality for your fitness needs.</p>
+          <div class="reviews">Reviews (24)</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="camera (1).png" alt="Camera">
+        <div class="product-info">
+          <div class="rating">★★★<span class="dim">★★</span></div>
+          <div class="price">$480.00</div>
+          <h3>Nike Cloud Shoes</h3>
+          <p>Built for comfort, made to last.</p>
+          <div class="reviews">Reviews (48)</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="tv.png" alt="TV">
+        <div class="product-info">
+          <div class="rating">★★★★★</div>
+          <div class="price">$360.00</div>
+          <h3>Adidas Summer</h3>
+          <p>Perfect shoes for your summer vibe.</p>
+          <div class="reviews">Reviews (74)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
     <div class="footer-container">
       <div class="footer-column">
         <h3>Zay Shop</h3>
-        <ul class="contact-info">
-          <li><i class="fas fa-map-marker-alt"></i> 123 Consectetur at ligula 10660</li>
-          <li><i class="fas fa-phone"></i> 010-020-0340</li>
-          <li><i class="fas fa-envelope"></i> info@company.com</li>
+        <ul>
+          <li>123 Consectetur at ligula 10660</li>
+          <li>010-020-0340</li>
+          <li>info@company.com</li>
         </ul>
       </div>
 
@@ -459,8 +456,6 @@
           <li><a href="#">Men's Shoes</a></li>
           <li><a href="#">Women's Shoes</a></li>
           <li><a href="#">Popular Dress</a></li>
-          <li><a href="#">Gym Accessories</a></li>
-          <li><a href="#">Sport Shoes</a></li>
         </ul>
       </div>
 
@@ -471,26 +466,21 @@
           <li><a href="#">About Us</a></li>
           <li><a href="#">Shop Locations</a></li>
           <li><a href="#">FAQs</a></li>
-          <li><a href="#">Contact</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <div class="subscribe-form">
-        <input type="email" placeholder="Email address">
+      <form class="subscribe-form">
+        <input type="email" placeholder="Email address" />
         <button>Subscribe</button>
-      </div>
+      </form>
     </div>
 
     <div class="footer-credit">
-      <p>Copyright @ 2025 Company Name | Designed by 
-        <a href="#">Zay Shop</a>
-      </p>
+      <p>&copy; 2025 Company Name | Designed by <a href="#">Zay Shop</a></p>
     </div>
   </footer>
-    
+
 </body>
 </html>
-
-
