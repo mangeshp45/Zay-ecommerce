@@ -1,0 +1,153 @@
+  body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+  }
+
+
+  .info {
+      background: #211f1f;
+      color: aliceblue;
+      padding: 8px 20px;
+      font-size: 14px;
+  }
+
+  .info .container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      align-items: center;
+  }
+
+
+  .hero {
+      background: linear-gradient(to right, #e8dbc2, #c7c7df);
+      position: relative;
+      overflow: hidden;
+      padding: 60px 20px;
+  }
+
+  .hero h1 {
+      font-size: 3rem;
+      color: #101010;
+  }
+
+  .hero p,
+  .hero h2,
+  .hero h3 {
+      color: #101010;
+  }
+
+  .hero img {
+      max-width: 100%;
+      height: auto;
+  }
+
+
+  .categories {
+      text-align: center;
+      padding: 60px 0;
+  }
+
+  .categories h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+  }
+
+  .categories .term {
+      border-radius: 50%;
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+  }
+
+  .categories .btn {
+      background-color: darkcyan;
+      color: white;
+      margin-top: 10px;
+      border-radius: 4px;
+  }
+
+  .featured-products {
+      background-color: #f9f9f9;
+      padding: 60px 0;
+      text-align: center;
+  }
+
+  .product-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease-in-out;
+  }
+
+  .product-card:hover {
+      transform: translateY(-5px);
+  }
+
+  .product-card img {
+      width: 100%;
+      border-radius: 10px 10px 0 0;
+  }
+
+  .product-info {
+      padding: 15px;
+      text-align: left;
+  }
+
+  .rating {
+      color: gold;
+  }
+
+  .dim {
+      color: #ccc;
+  }
+
+  .price {
+      float: right;
+      font-weight: bold;
+      color: #777;
+  }
+
+  .reviews {
+      font-size: 0.85em;
+      color: #aaa;
+  }
+
+
+  .footer {
+      background-color: #0d1725;
+      color: #fff;
+      padding: 60px 0 20px;
+  }
+
+  .footer-column h3,
+  .footer-column h4 {
+      color: #4CAF50;
+      margin-bottom: 15px;
+  }
+
+  .footer-column ul {
+      list-style: none;
+      padding: 0;
+  }
+
+  .footer-column ul li a {
+      color: #ccc;
+      text-decoration: none;
+  }
+
+  .footer-column ul li a:hover {
+      color: #4CAF50;
+  }
+
+  .footer-credit {
+      text-align: center;
+      color: #aaa;
+      font-size: 14px;
+      margin-top: 20px;
+  }
+
+  .footer-credit a {
+      color: #4CAF50;
+      text-decoration: none;
+  }

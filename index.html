@@ -2,174 +2,86 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <link rel="stylesheet" href="style.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Zay Ecommerce</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
     body {
       font-family: Arial, sans-serif;
       line-height: 1.6;
     }
 
-   
+    
     .info {
-      background: rgb(33, 31, 31);
+      background: #211f1f;
       color: aliceblue;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
       padding: 8px 20px;
-      flex-wrap: wrap;
-    }
-
-    .info p, .info span {
-      margin: 0 10px;
       font-size: 14px;
     }
 
-   
-    .navbar {
+    .info .container {
       display: flex;
-      align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      padding: 10px 20px;
+      align-items: center;
     }
 
-    .title {
-      font-size: 40px;
-      color: brown;
-    }
-
-    .menu {
-      list-style: none;
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .menu li a {
-      text-decoration: none;
-      font-size: 18px;
-      color: black;
-    }
-
-    .menu li a:hover {
-      font-weight: bold;
-      text-decoration: underline;
-    }
-
-    .searchbar input {
-      padding: 8px;
-      width: 250px;
-      border-radius: 8px;
-      border: none;
-      box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
-    }
-
-    
-    .mob {
-      background: linear-gradient(to right,rgb(232, 219, 194),rgb(199, 199, 223));
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      padding: 50px 20px;
+   
+    .hero {
+      background: linear-gradient(to right, #e8dbc2, #c7c7df);
       position: relative;
+      overflow: hidden;
+      padding: 60px 20px;
     }
 
-    .mob h1.she {
-      font-size: 50px;
+    .hero h1 {
+      font-size: 3rem;
       color: #101010;
-      padding-left: 10%; 
     }
 
-    .mob p.some, .mob h2.prize, .mob h1.cash, .mob h1.company {
+    .hero p, .hero h2, .hero h3 {
       color: #101010;
-      margin-top: 10px;
-       padding-left: 10%; 
     }
 
-    .shoe {
+    .hero img {
       max-width: 100%;
       height: auto;
-      position: absolute;
-      right: 15%;
-      bottom: 95px;
     }
 
     
     .categories {
       text-align: center;
-      margin-top: 40px;
-      padding: 20px;
+      padding: 60px 0;
     }
 
-    .cat {
-      font-size: 36px;
+    .categories h1 {
+      font-size: 2.2rem;
       margin-bottom: 10px;
     }
 
-    .subtitle {
-      font-size: 16px;
-      color: #555;
-    }
-
-    .gap {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10%;
-      margin-top: 30px;
-    }
-
-    .category {
-      text-align: center;
-    }
-
-    .term {
+    .categories .term {
       border-radius: 50%;
-      height: 160px;
       width: 160px;
+      height: 160px;
       object-fit: cover;
     }
 
-    .btn {
-      padding: 10px;
+    .categories .btn {
       background-color: darkcyan;
-      border: none;
+      color: white;
       margin-top: 10px;
       border-radius: 4px;
     }
 
-    .btn .show {
-      color: #fff;
-      text-decoration: none;
-    }
-
-   
     .featured-products {
-      text-align: center;
-      padding: 50px 20px;
       background-color: #f9f9f9;
-      margin-top: 5%;
-    }
-
-    .product-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 50px;
-      margin-top: 5%;
+      padding: 60px 0;
+      text-align: center;
     }
 
     .product-card {
       background: #fff;
-      width: 300px;
       border-radius: 10px;
       box-shadow: 0 4px 10px rgba(0,0,0,0.1);
       transition: transform 0.2s ease-in-out;
@@ -181,8 +93,7 @@
 
     .product-card img {
       width: 100%;
-      border-top-left-radius: 10px;
-      border-top-right-radius: 10px;
+      border-radius: 10px 10px 0 0;
     }
 
     .product-info {
@@ -213,30 +124,17 @@
     .footer {
       background-color: #0d1725;
       color: #fff;
-      padding: 40px 20px;
-      margin-top: 5%;
+      padding: 60px 0 20px;
     }
 
-    .footer-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 30px;
-    }
-
-    .footer-column {
-      flex: 1;
-      min-width: 220px;
-    }
-
-    .footer-column h3,
-    .footer-column h4 {
-      margin-bottom: 15px;
+    .footer-column h3, .footer-column h4 {
       color: #4CAF50;
+      margin-bottom: 15px;
     }
 
     .footer-column ul {
       list-style: none;
+      padding: 0;
     }
 
     .footer-column ul li a {
@@ -246,35 +144,6 @@
 
     .footer-column ul li a:hover {
       color: #4CAF50;
-    }
-
-    .footer-bottom {
-      border-top: 1px solid #2c3e50;
-      margin-top: 30px;
-      padding-top: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .subscribe-form {
-      display: flex;
-    }
-
-    .subscribe-form input {
-      padding: 10px;
-      border-radius: 4px 0 0 4px;
-      border: none;
-      width: 200px;
-    }
-
-    .subscribe-form button {
-      padding: 10px 20px;
-      background: #4CAF50;
-      color: white;
-      border: none;
-      border-radius: 0 4px 4px 0;
     }
 
     .footer-credit {
@@ -288,149 +157,122 @@
       color: #4CAF50;
       text-decoration: none;
     }
-
-    
-    @media (max-width: 768px) {
-      .shoe {
-        position: static;
-        width: 100%;
-        margin-top: 20px;
-      }
-
-      .mob {
-        align-items: center;
-        text-align: center;
-      }
-
-      .navbar {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
-      }
-
-      .menu {
-        flex-direction: column;
-        gap: 10px;
-      }
-
-      .searchbar input {
-        width: 100%;
-      }
-
-      .footer-container, .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 20px;
-      }
-
-      .subscribe-form {
-        flex-direction: column;
-        width: 100%;
-      }
-
-      .subscribe-form input, .subscribe-form button {
-        width: 100%;
-        border-radius: 4px;
-      }
-
-      .product-grid {
-        flex-direction: column;
-        align-items: center;
-      }
-    }
   </style>
 </head>
+
 <body>
 
  
-  <header>
-    <div class="info">
-      <p>Mail: info@company.com</p>
+  <div class="info">
+    <div class="container">
+      <p class="mb-0">Mail: info@company.com</p>
       <span>Contact: 8575655545</span>
-      <p>Business Hub</p>
+      <p class="mb-0">Business Hub</p>
     </div>
+  </div>
 
-    <div class="navbar">
-      <h1 class="title">Zay</h1>
-      <ul class="menu">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Shop</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-      <div class="searchbar">
-        <input type="search" placeholder="Search here" />
+  
+  <nav class="navbar navbar-expand-lg bg-light">
+    <div class="container">
+      <a class="navbar-brand text-brown fs-1 fw-bold" href="#">Zay</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search here" aria-label="Search">
+        </form>
       </div>
     </div>
+  </nav>
 
-    <div class="mob">
-      <h1 class="she">Make Your <br> Style</h1>
-      <p class="some">Tampil beda dengan sepatu aerostreet <br> buat style kamu lebih berkeleas.</p>
-      <h2 class="prize">Starts from</h2>
-      <h1 class="cash">Rs. 499.00</h1>
-      <h1 class="company">Puma | Adidas | Nike | Reebok</h1>
-      <img src="shoes.png" alt="Shoe Image" class="shoe">
-    </div>
-  </header>
-
- 
-  <section class="categories">
-    <h1 class="cat">Categories of The Month</h1>
-    <p class="subtitle">Explore top fashion and accessories to upgrade your look.</p>
-
-    <div class="gap">
-      <div class="category">
-        <img src="shoe.png" alt="Shoes" class="term">
-        <h3>Shoes</h3>
-        <button class="btn"><a href="#" class="show">GO Shop</a></button>
+  <section class="hero">
+    <div class="container d-flex flex-column flex-lg-row align-items-center">
+      <div class="text-center text-lg-start">
+        <h1>Make Your <br> Style</h1>
+        <p>Tampil beda dengan sepatu Aerostreet, <br> buat style kamu lebih berkelas.</p>
+        <h2>Starts from</h2>
+        <h3 class="fw-bold">Rs. 499.00</h3>
+        <p>Puma | Adidas | Nike | Reebok</p>
       </div>
-      <div class="category">
-        <img src="watch.png" alt="Watches" class="term">
-        <h3>Watches</h3>
-        <button class="btn"><a href="#" class="show">GO Shop</a></button>
-      </div>
-      <div class="category">
-        <img src="gogle.png" alt="Accessories" class="term">
-        <h3>Accessories</h3>
-        <button class="btn"><a href="#" class="show">GO Shop</a></button>
+      <div class="mt-4 mt-lg-0 ms-lg-5">
+        <img src="shoes.png" alt="Shoe Image">
       </div>
     </div>
   </section>
 
- 
-  <section class="featured-products">
-    <h1>Featured Products</h1>
-    <p>Our top picks just for you. Quality and style guaranteed.</p>
+  
+  <section class="categories">
+    <div class="container">
+      <h1>Categories of The Month</h1>
+      <p>Explore top fashion and accessories to upgrade your look.</p>
+      <div class="row justify-content-center mt-4">
+        <div class="col-12 col-md-4 mb-4">
+          <img src="shoe.png" alt="Shoes" class="term mb-3">
+          <h3>Shoes</h3>
+          <a href="#" class="btn">Go Shop</a>
+        </div>
+        <div class="col-12 col-md-4 mb-4">
+          <img src="watch.png" alt="Watches" class="term mb-3">
+          <h3>Watches</h3>
+          <a href="#" class="btn">Go Shop</a>
+        </div>
+        <div class="col-12 col-md-4 mb-4">
+          <img src="gogle.png" alt="Accessories" class="term mb-3">
+          <h3>Accessories</h3>
+          <a href="#" class="btn">Go Shop</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <div class="product-grid">
-      <div class="product-card">
-        <img src="mobile.png" alt="Mobile">
-        <div class="product-info">
-          <div class="rating">★★★<span class="dim">★★</span></div>
-          <div class="price">$240.00</div>
-          <h3>Gym Weight</h3>
-          <p>Top-tier quality for your fitness needs.</p>
-          <div class="reviews">Reviews (24)</div>
+  
+  <section class="featured-products">
+    <div class="container">
+      <h1>Featured Products</h1>
+      <p>Our top picks just for you. Quality and style guaranteed.</p>
+      <div class="row justify-content-center mt-5">
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="product-card">
+            <img src="mobile.png" alt="Mobile">
+            <div class="product-info">
+              <div class="rating">★★★<span class="dim">★★</span></div>
+              <div class="price">$240.00</div>
+              <h3>Gym Weight</h3>
+              <p>Top-tier quality for your fitness needs.</p>
+              <div class="reviews">Reviews (24)</div>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="product-card">
-        <img src="camera (1).png" alt="Camera">
-        <div class="product-info">
-          <div class="rating">★★★<span class="dim">★★</span></div>
-          <div class="price">$480.00</div>
-          <h3>Nike Cloud Shoes</h3>
-          <p>Built for comfort, made to last.</p>
-          <div class="reviews">Reviews (48)</div>
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="product-card">
+            <img src="camera (1).png" alt="Camera">
+            <div class="product-info">
+              <div class="rating">★★★<span class="dim">★★</span></div>
+              <div class="price">$480.00</div>
+              <h3>Nike Cloud Shoes</h3>
+              <p>Built for comfort, made to last.</p>
+              <div class="reviews">Reviews (48)</div>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="product-card">
-        <img src="tv.png" alt="TV">
-        <div class="product-info">
-          <div class="rating">★★★★★</div>
-          <div class="price">$360.00</div>
-          <h3>Adidas Summer</h3>
-          <p>Perfect shoes for your summer vibe.</p>
-          <div class="reviews">Reviews (74)</div>
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="product-card">
+            <img src="tv.png" alt="TV">
+            <div class="product-info">
+              <div class="rating">★★★★★</div>
+              <div class="price">$360.00</div>
+              <h3>Adidas Summer</h3>
+              <p>Perfect shoes for your summer vibe.</p>
+              <div class="reviews">Reviews (74)</div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -438,49 +280,48 @@
 
   
   <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-column">
-        <h3>Zay Shop</h3>
-        <ul>
-          <li>123 Consectetur at ligula 10660</li>
-          <li>010-020-0340</li>
-          <li>info@company.com</li>
-        </ul>
+    <div class="container">
+      <div class="row footer-container">
+        <div class="col-md-4 footer-column mb-4">
+          <h3>Zay Shop</h3>
+          <ul>
+            <li>123 Consectetur at ligula 10660</li>
+            <li>010-020-0340</li>
+            <li>info@company.com</li>
+          </ul>
+        </div>
+        <div class="col-md-4 footer-column mb-4">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#">Luxury</a></li>
+            <li><a href="#">Sport Wear</a></li>
+            <li><a href="#">Men's Shoes</a></li>
+            <li><a href="#">Women's Shoes</a></li>
+            <li><a href="#">Popular Dress</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 footer-column mb-4">
+          <h4>Further Info</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Shop Locations</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+          <form class="d-flex mt-3">
+            <input type="email" class="form-control me-2" placeholder="Email address">
+            <button class="btn btn-success">Subscribe</button>
+          </form>
+        </div>
       </div>
 
-      <div class="footer-column">
-        <h4>Products</h4>
-        <ul>
-          <li><a href="#">Luxury</a></li>
-          <li><a href="#">Sport Wear</a></li>
-          <li><a href="#">Men's Shoes</a></li>
-          <li><a href="#">Women's Shoes</a></li>
-          <li><a href="#">Popular Dress</a></li>
-        </ul>
+      <div class="footer-credit">
+        <p>&copy; 2025 Company Name | Designed by <a href="#">Zay Shop</a></p>
       </div>
-
-      <div class="footer-column">
-        <h4>Further Info</h4>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Shop Locations</a></li>
-          <li><a href="#">FAQs</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <form class="subscribe-form">
-        <input type="email" placeholder="Email address" />
-        <button>Subscribe</button>
-      </form>
-    </div>
-
-    <div class="footer-credit">
-      <p>&copy; 2025 Company Name | Designed by <a href="#">Zay Shop</a></p>
     </div>
   </footer>
 
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
