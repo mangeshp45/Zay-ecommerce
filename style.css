@@ -1,116 +1,110 @@
     .info {
-      background: #211f1f;
-      color: aliceblue;
-      padding: 8px 20px;
-      font-size: 14px;
+        background: #211f1f;
+        color: aliceblue;
+        padding: 8px 20px;
+        font-size: 14px;
     }
 
     .hero {
-      background: linear-gradient(to right, #e8dbc2, #c7c7df);
-      padding: 60px 0;
+        background: linear-gradient(to right, #e8dbc2, #c7c7df);
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 60px 20px;
+        margin-top: 0;
     }
 
-    .hero h1 {
-      font-size: 3rem;
-      font-weight: bold;
-      color: #101010;
+    .hero h1,
+    .hero p {
+        color: #101010;
     }
 
-    .hero p, .hero h2, .hero h3 {
-      color: #101010;
-    }
 
-    .hero img {
-      max-width: 400px;          
-      height: auto;
-      margin-right: 40px;        
-    }
-
-    
     .categories {
-      text-align: center;
-      padding: 60px 0;
+        text-align: center;
+        padding: 60px 0;
     }
 
     .categories .term {
-      border-radius: 50%;
-      width: 160px;
-      height: 160px;
-      object-fit: cover;
+        border-radius: 50%;
+        width: 160px;
+        height: 160px;
+        object-fit: cover;
     }
 
     .categories .btn {
-      background-color: darkcyan;
-      color: white;
-      border-radius: 4px;
-      margin-top: 10px;
+        background-color: darkcyan;
+        color: white;
+        border-radius: 4px;
+        margin-top: 10px;
     }
 
-    
+
     .product-card {
-      background: #fff;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-      transition: transform 0.2s;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s;
     }
 
     .product-card:hover {
-      transform: translateY(-5px);
+        transform: translateY(-5px);
     }
 
-    .product-card img {
-      width: 100%;
-      border-radius: 10px 10px 0 0;
+    .product-card {
+        width: 100%;
+        border-radius: 10px 10px 0 0;
     }
 
     .product-info {
-      padding: 15px;
-      text-align: left;
+        padding: 15px;
+        text-align: left;
     }
 
     .rating {
-      color: gold;
+        color: gold;
     }
 
     .price {
-      float: right;
-      font-weight: bold;
-      color: #777;
+        float: right;
+        font-weight: bold;
+        color: #777;
     }
 
     .reviews {
-      font-size: 0.85em;
-      color: #aaa;
+        font-size: 0.85em;
+        color: #aaa;
     }
 
-   
+
     .footer {
-      background-color: #0d1725;
-      color: #fff;
-      padding: 60px 0 20px;
+        background-color: #0d1725;
+        color: #fff;
+        padding: 60px 0 20px;
     }
 
     .footer a {
-      color: #ccc;
-      text-decoration: none;
+        color: #ccc;
+        text-decoration: none;
     }
 
     .footer a:hover {
-      color: #4CAF50;
+        color: #4CAF50;
     }
 
     .footer-credit {
-      text-align: center;
-      color: #aaa;
-      font-size: 14px;
-      margin-top: 20px;
+        text-align: center;
+        color: #aaa;
+        font-size: 14px;
+        margin-top: 20px;
     }
 
-   
+
     @media (max-width: 768px) {
-      .hero img {
-        margin: 20px auto 0 auto;  
-        display: block;
-        max-width: 300px;
-      }
+        .hero img {
+            margin: 20px auto 0 auto;
+            display: block;
+            max-width: 300px;
+        }
     }
